@@ -37,7 +37,7 @@ example : f '' s ⊆ v ↔ s ⊆ f ⁻¹' v
 where
   mp (_ : f '' s ⊆ v) x (_ : x ∈ s) :=
     suffices f x ∈ v by simp_all only [Set.mem_preimage]
-    have : f x ∈ f '' s := by aesop
+    have : f x ∈ f '' s := by grind
     show f x ∈ v from ‹f '' s ⊆ v› this
 
   mpr (_ : s ⊆ f ⁻¹' v) y (_ : y ∈ f '' s) :=
@@ -46,6 +46,6 @@ where
       have : x ∈ f ⁻¹' v := ‹s ⊆ f ⁻¹' v› ‹x ∈ s›
       by simp_all only [Set.mem_preimage]
     have : ∃ x ∈ s, f x = y := by simp_all only [Set.mem_image]
-    show y ∈ v by aesop
+    show y ∈ v by grind
 
 end Sets

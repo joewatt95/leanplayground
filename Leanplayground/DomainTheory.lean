@@ -63,7 +63,9 @@ lemma lfpApprox_limit_eq_sup_lfpApprox (_ : Order.IsSuccLimit o) :
   lfpApprox f ⊥ o = ⨆ o' < o, lfpApprox f ⊥ o' :=
   Eq.symm <| calc
       ⨆ o' < o, lfpApprox f ⊥ o'
-  _ = sSup {lfpApprox f ⊥ o' | o' < o} := biSup_eq_sSup
+  _ = sSup {lfpApprox f ⊥ o' | o' < o} :=
+    have := biSup_eq_sSup (S := {o' | o' < o}) (f := lfpApprox f ⊥)
+    by simp_all
 
   _ = sSup {f (lfpApprox f ⊥ o') | o' < o} :=
     le_antisymm
@@ -98,7 +100,9 @@ lemma lfpApprox_omega0_eq_sSup_lfpApprox_Nat :
   calc
       lfpApprox f ⊥ ω
   _ = ⨆ o < ω, lfpApprox f ⊥ o := lfpApprox_limit_eq_sup_lfpApprox isSuccLimit_omega0
-  _ = sSup {lfpApprox f ⊥ o | o < ω} := biSup_eq_sSup
+  _ = sSup {lfpApprox f ⊥ o | o < ω} :=
+    have := biSup_eq_sSup (S := {o' | o' < ω}) (f := lfpApprox f ⊥)
+    by simp_all
   _ = ⨆ n : ℕ, lfpApprox f ⊥ n := by aesop (add norm lt_omega0)
 
 theorem fix_eq_order_lfp :
