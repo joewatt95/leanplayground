@@ -12,7 +12,6 @@ import Canonical
 import Hammer
 import Smt
 import Smt.Real
-import Leanplayground.Util.SOS
 
 import LeanSearchClient
 import Loogle.Find
