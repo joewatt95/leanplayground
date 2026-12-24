@@ -13,7 +13,7 @@ require "chasenorman" / Canonical @ git "v4.37.0"
 
 require "JOSHCLUNE" / Hammer @ git "v4.37.0"
 
-require "leanprover" / sos @ git "8ba6c3434b3943527947a60c2d1d15a54dc142e5"
+require "leanprover" / sos @ git "4cf8bfb070739c61ab81275ca60356dc8c51bed2"
 
 require "nomeata" / loogle @ git "9f11169aaebf1ed1e7dcc4077f2aafe0fcf66fd0"
 
