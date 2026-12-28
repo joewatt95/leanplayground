@@ -65,7 +65,7 @@
    "type": "git",
    "subDir": null,
    "scope": "chasenorman",
-   "rev": "d3c315cc993fa9c90b3124966fe6467f18810e1e",
+   "rev": "a1a20567c522d4d63f27a09c7ad2c30f25a3b59e",
    "name": "Canonical",
    "manifestFile": "lake-manifest.json",
    "inputRev": "v4.37.0",
